@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "تغليف التطبيقات",
+    "slug": "app5cqu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2d5a4d",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.web2apk.app5cqu"
+    },
+    "extra": {
+      "siteUrl": "https://quixotic-snap-app-gen1.base44.app/",
+      "watermarkFree": true
+    }
+  }
+}
